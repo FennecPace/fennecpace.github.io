@@ -5,31 +5,142 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FennecPace: control your treadmill over Bluetooth</title>
 <meta name="description" content="Free runs, interval workouts and live stats on your treadmill. Android, Linux and Windows. No account, no ads.">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#run">Skip to content</a>
+<header class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <div class="brand"><img src="img/mark.svg" alt=""><div>Fennec<span>Pace</span></div></div>
+      <h1>Going nowhere, right on pace</h1>
+      <p class="lede">FennecPace controls your treadmill over Bluetooth: free runs, interval workouts and live stats, on Android, Linux and Windows. The view doesn't change. The speed does, by itself.</p>
+      <a class="go" href="#download">Get the app</a>
+    </div>
+    <nav class="post" aria-label="Sections">
+      <ul>
+        <li><a class="sign" href="#run">Run <small>0 m from home</small></a></li>
+        <li><a class="sign" href="#workouts">Workouts <small>one more round</small></a></li>
+        <li><a class="sign" href="#heart">Heart rate <small>still talking</small></a></li>
+        <li><a class="sign" href="#history">History <small>it did happen</small></a></li>
+        <li><a class="sign" href="#safety">Safety <small>key clipped on?</small></a></li>
+        <li><a class="sign" href="#download">Download <small>free</small></a></li>
+      </ul>
+    </nav>
+  </div>
+  <svg class="dunes" viewBox="0 0 1440 360" preserveAspectRatio="xMinYMax slice" aria-hidden="true">
+    <circle cx="560" cy="128" r="62" fill="#fbe3bd"/>
+    <path fill="#c98f56" d="M0 210Q180 120 370 176T720 150Q900 96 1080 168T1440 140V360H0Z"/>
+    <path fill="#b3773f" d="M370 176Q470 190 560 260T900 330L560 360H0V300Q230 280 370 176ZM1080 168Q1180 200 1250 270T1440 330V360H900Q1040 290 1080 168Z"/>
+    <path fill="#7d5236" d="M0 290Q240 196 480 268T960 262T1440 246V360H0Z"/>
+    <path fill="#5f3d29" d="M480 268Q600 290 700 330L760 360H200Q400 340 480 268ZM960 262Q1080 290 1160 360H820Q930 330 960 262Z"/>
+    <g transform="translate(20 -16)"><g fill="#13212c"><path d="M232 312h196a12 12 0 0 1 0 24H232a12 12 0 0 1 0-24Z"/><path d="M414 316l22-108h-30v-10h44l-25 122Z"/></g>
+    <path stroke="#a4f02a" stroke-width="3" stroke-dasharray="16 10" d="M236 314H424"/>
+    <image href="img/mark.svg" x="222" y="200" width="150" height="111"/></g>
+    <path fill="#f4e8d5" d="M0 340Q360 316 720 342T1440 334V360H0Z"/>
+  </svg>
+</header>
+
 <main>
-<img class="logo" src="logo.png" alt="FennecPace" width="1774" height="549">
-<h1>Your treadmill, controlled from your phone or computer</h1>
-<p>Free runs, interval workouts and live stats over Bluetooth, on Android, Linux and Windows. It works with
-treadmills that support the standard Fitness Machine Service (FTMS). No account, no ads, and your runs stay on
-your device.</p>
-<p><a class="button" href="https://github.com/FennecPace/FennecPace/releases/latest">Download</a></p>
-<div class="shots">
-<img src="free-run.png" alt="A free run" width="824" height="1784">
-<img src="workout.png" alt="A workout during an interval" width="824" height="1784">
-<img src="workouts.png" alt="The workout templates" width="824" height="1784">
-<img src="run-summary.png" alt="The summary of a finished run" width="824" height="1784">
-</div>
-<p class="muted">Very early release: before you run with it, test it standing beside the treadmill. See the
-<a href="https://github.com/FennecPace/FennecPace/blob/main/help/README.md#before-your-first-run">first steps</a>.</p>
-<footer class="muted">
-<a href="https://github.com/FennecPace/FennecPace/blob/main/help/README.md">Help</a> ·
-<a href="https://github.com/FennecPace/FennecPace">Source code</a> ·
-<a href="https://discord.gg/kYWrNeAkaa">Discord</a> ·
-<a href="privacy/">Privacy policy</a>
-</footer>
+<section class="band" id="run">
+  <div class="wrap">
+    <h2>Run without poking the console</h2>
+    <p class="lede">Your phone or computer takes over the buttons. Change the speed on the treadmill anyway and the app follows, no hard feelings.</p>
+    <div class="stages">
+      <article class="stage">
+        <div class="shot" style="--sky:#a9cbd3;--floor:#5f8f98"><img src="img/free-run.png" alt="A free run at 9.5 km/h with quick buttons for speed and incline" width="824" height="1784"></div>
+        <h3>Free run</h3>
+        <p>Quick buttons for speed and incline, live pace, laps every kilometre or mile. For days without a plan.</p>
+      </article>
+      <article class="stage">
+        <div class="shot" style="--sky:#efb27a;--floor:#c98f56"><img src="img/workout.png" alt="A workout during a fast interval" width="824" height="1784"></div>
+        <h3>Workout</h3>
+        <p>The belt changes speed and incline for you, and a beep or a voice says so first. Skip, add 30 seconds, make it easier or harder.</p>
+      </article>
+      <article class="stage">
+        <div class="shot" style="--sky:#bcd6a0;--floor:#7ba05b"><img src="img/run-summary.png" alt="The summary of a finished run with heart rate, speed and incline" width="824" height="1784"></div>
+        <h3>Summary</h3>
+        <p>Distance, pace, climb and heart rate in one chart. Saved before you've found your towel.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band plan" id="workouts">
+  <div class="wrap">
+    <h2>Plan it in paces, not in belt speeds</h2>
+    <p class="lede">Write workouts the way runners do, in min/km or min/mile. The app works out the belt speed. This one is three rounds of four fast repeats, drawn to scale:</p>
+    <figure class="profile">
+      <svg viewBox="0 0 1120 240" preserveAspectRatio="none" role="img" aria-label="Workout profile: easy 10 minutes, three rounds of four 40 second repeats with 3 minutes between them, easy 10 minutes"><rect x="0.0" y="85.5" width="139.8" height="154.5" fill="#5b93c7"/><rect x="141.8" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="151.2" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="193.8" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="203.2" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="245.7" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="255.2" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="297.7" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="307.2" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="349.7" y="112.2" width="68.9" height="127.8" fill="#4fb5a4"/><rect x="420.6" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="430.0" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="472.6" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="482.0" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="524.6" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="534.0" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="576.5" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="586.0" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="628.5" y="112.2" width="68.9" height="127.8" fill="#4fb5a4"/><rect x="699.4" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="708.9" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="751.4" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="760.8" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="803.4" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="812.8" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="855.4" y="10.0" width="7.5" height="230.0" fill="#7fd000"/><rect x="864.8" y="112.2" width="40.5" height="127.8" fill="#4fb5a4"/><rect x="907.3" y="112.2" width="68.9" height="127.8" fill="#4fb5a4"/><rect x="978.2" y="85.5" width="139.8" height="154.5" fill="#5b93c7"/></svg>
+      <figcaption><span class="key" style="--k:#5b93c7">10 min at 5:35 /km</span><span class="key" style="--k:#7fd000">40 s at 3:45 /km</span><span class="key" style="--k:#4fb5a4">3 min at 6:45 /km, 5 more after each round</span></figcaption>
+    </figure>
+    <ul class="facts">
+      <li>More than 20 templates: intervals, hills, tempo, easy</li>
+      <li>Your own editor, with repeats inside repeats</li>
+      <li>Steps by time or by distance</li>
+      <li>Your own pace zones</li>
+      <li>Import and export Zwift workout files</li>
+      <li>Send workouts to another device with QR codes</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap trio">
+    <article id="heart">
+      <svg viewBox="0 0 320 220" aria-hidden="true"><path fill="#f0c4ae" d="M0 0h320v220H0Z"/><path fill="#e0523f" d="M160 182C70 124 82 48 128 48c18 0 28 12 32 24 4-12 14-24 32-24 46 0 58 76-32 134Z"/><path fill="none" stroke="#17211d" stroke-width="7" stroke-linejoin="round" d="M0 116h104l14-26 20 58 22-84 18 66 10-14h132"/></svg>
+      <h3>Heart rate</h3>
+      <p>From a Bluetooth chest strap, a watch that can broadcast it, or the treadmill. With zones, so easy days stay easy. In theory.</p>
+    </article>
+    <article id="history">
+      <svg viewBox="0 0 320 220" aria-hidden="true"><path fill="#a9cbd3" d="M0 0h320v220H0Z"/><path fill="#5f8f98" d="M0 180h320v40H0Z"/><g fill="#13212c"><path d="M40 134h30v46H40ZM88 108h30v72H88ZM136 122h30v58h-30ZM184 82h30v98h-30ZM232 96h30v84h-30Z"/></g><path fill="#a4f02a" d="M184 58h30v24h-30Z"/><path fill="none" stroke="#f4e8d5" stroke-width="6" d="M55 104 103 80l48 14 48-52 48 22"/></svg>
+      <h3>History</h3>
+      <p>Every run with its replay. Export a FIT file for other running services, or keep it to yourself.</p>
+    </article>
+    <article id="data">
+      <svg viewBox="0 0 320 220" aria-hidden="true"><path fill="#bcd6a0" d="M0 0h320v220H0Z"/><path fill="#7ba05b" d="M0 186h320v34H0Z"/><rect x="112" y="22" width="96" height="176" rx="14" fill="#13212c"/><path fill="#f4e8d5" d="M124 42h72v128h-72Z"/><path fill="#17211d" d="M146 100h28v28h-28Z"/><path fill="none" stroke="#17211d" stroke-width="7" d="M149 100V87a11 11 0 0 1 22 0v13"/></svg>
+      <h3>Your data</h3>
+      <p>No account, no ads, no tracking. Runs stay on your device until you export them. <a href="privacy/">Privacy policy</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="band safety" id="safety">
+  <div class="wrap">
+    <h2>It moves a belt under your feet</h2>
+    <p class="lede">So the jokes stop here for a moment.</p>
+    <ul class="facts">
+      <li>The app never sends more than your own limits for speed and incline</li>
+      <li>Speed changes ramp, they don't jump</li>
+      <li>Stop is always on the screen during a run</li>
+      <li>After a lost connection the run goes on only if the belt still runs as it did. Otherwise the app asks first</li>
+    </ul>
+    <p class="key-tip">Always clip on the safety key. It is the one stop that always works.</p>
+    <p class="lede">This is a very early release, tried on very few real treadmills. Test yours standing beside it first: <a href="https://github.com/FennecPace/FennecPace/blob/main/help/README.md#before-your-first-run">first steps</a>.</p>
+  </div>
+</section>
+
+<section class="band get" id="download">
+  <div class="wrap">
+    <h2>Free, and open source</h2>
+    <p class="lede">You need a treadmill that supports the Bluetooth standard for fitness machines (FTMS). The app can check yours.</p>
+    <table>
+      <tr><th scope="row">Android</th><td>APK, 64-bit ARM, Android 8 or newer</td></tr>
+      <tr><th scope="row">Windows</th><td>Installer or zip</td></tr>
+      <tr><th scope="row">Linux</th><td>Arch, Debian and Ubuntu, Fedora, AppImage</td></tr>
+      <tr><th scope="row">iPhone and Mac</th><td>Not planned yet</td></tr>
+    </table>
+    <a class="go" href="https://github.com/FennecPace/FennecPace/releases/latest">Download on GitHub</a>
+  </div>
+</section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div>FennecPace, GPL-3.0. No foxes were timed.</div>
+    <nav aria-label="Links"><a href="https://github.com/FennecPace/FennecPace/blob/main/help/README.md">Help</a><a href="https://github.com/FennecPace/FennecPace">Source code</a><a href="https://discord.gg/kYWrNeAkaa">Discord</a><a href="privacy/">Privacy policy</a></nav>
+  </div>
+</footer>
 </body>
 </html>
