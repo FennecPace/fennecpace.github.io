@@ -53,6 +53,10 @@ h1 { font-size: clamp(3.2rem, 7.6vw, 6.2rem); line-height: .92; }
 .shot { height: 25rem; overflow: hidden; padding: 2rem 2rem 0; background: linear-gradient(var(--sky), var(--sky) 72%, var(--floor) 72%); }
 .shot img { width: 100%; max-width: 17rem; margin-inline: auto; border-radius: 18px 18px 0 0; }
 .stage h3 { margin-top: 1.2rem; } .stage p { margin-top: .5rem; }
+.shot.wide { height: auto; margin-top: 2.75rem; padding: clamp(1rem, 4vw, 3rem) clamp(1rem, 4vw, 3rem) 0; }
+.shot.wide img { max-width: 100%; border-radius: 14px 14px 0 0; }
+.pair { display: grid; grid-template-columns: 1fr 2fr; gap: 2.25rem; margin-top: 2.75rem; }
+.pair .shot:last-child img { max-width: none; border-radius: 14px 14px 0 0; }
 
 /* The workout, drawn to scale. */
 .plan { background: #fffaf1; }
@@ -86,7 +90,8 @@ footer a { text-decoration-color: var(--lime); }
   .hero .wrap { grid-template-columns: 1fr; gap: 0; }
   .intro { padding-bottom: 2.5rem; }
   .post { padding: 1.5rem 0 clamp(12rem, 40vw, 20rem) 1.2rem; max-width: 26rem; } .post::before { top: 0; }
-  .stages, .trio { grid-template-columns: 1fr; gap: 3rem; } .stage:nth-child(n) { margin-top: 0; }
+  .stages, .trio, .pair { grid-template-columns: 1fr; gap: 3rem; } .stage:nth-child(n) { margin-top: 0; }
 }
+@media (max-width: 900px) { .pair .shot:last-child { height: auto; } }
 @media (max-width: 560px) { .facts { grid-template-columns: 1fr; } .sign small { font-size: 1rem; } .get th { width: 42%; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sign { transition: none; } }

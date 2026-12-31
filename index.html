@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FennecPace: control your treadmill over Bluetooth</title>
-<meta name="description" content="Free runs, interval workouts and live stats on your treadmill. Android, Linux and Windows. No account, no ads.">
+<meta name="description" content="Free runs, interval workouts and GPX routes on your treadmill. Android, Linux and Windows. No account needed, no ads.">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,13 +15,15 @@
     <div class="intro">
       <div class="brand"><img src="img/mark.svg" alt=""><div>Fennec<span>Pace</span></div></div>
       <h1>Going nowhere, right on pace</h1>
-      <p class="lede">FennecPace controls your treadmill over Bluetooth: free runs, interval workouts and live stats, on Android, Linux and Windows. The view doesn't change. The speed does, by itself.</p>
+      <p class="lede">FennecPace controls your treadmill over Bluetooth: free runs, interval workouts and your own routes, on Android, Linux and Windows. The view doesn't change. The speed does, by itself.</p>
       <a class="go" href="#download">Get the app</a>
     </div>
     <nav class="post" aria-label="Sections">
       <ul>
         <li><a class="sign" href="#run">Run <small>0 m from home</small></a></li>
         <li><a class="sign" href="#workouts">Workouts <small>one more round</small></a></li>
+        <li><a class="sign" href="#routes">Routes <small>hills, no rain</small></a></li>
+        <li><a class="sign" href="#sync">Sync <small>your own server</small></a></li>
         <li><a class="sign" href="#heart">Heart rate <small>still talking</small></a></li>
         <li><a class="sign" href="#history">History <small>it did happen</small></a></li>
         <li><a class="sign" href="#safety">Safety <small>key clipped on?</small></a></li>
@@ -86,6 +88,40 @@
   </div>
 </section>
 
+<section class="band" id="routes">
+  <div class="wrap">
+    <h2>Run your own route, indoors</h2>
+    <p class="lede">Import a GPX file from your watch or a route planner. The belt climbs where the road climbs, and a map shows where you would be if you had gone outside.</p>
+    <div class="shot wide" style="--sky:#a9cbd3;--floor:#7ba05b"><img src="img/route.png" alt="A run on a route: speed and incline, a map with the position, and the hills of the route" width="1800" height="1075" loading="lazy"></div>
+    <ul class="facts">
+      <li>The incline follows the hills, within your limits and those of your treadmill</li>
+      <li>Run at your own speed, at the average pace of the recorded run, or at its pace kilometre by kilometre</li>
+      <li>Change the incline by hand whenever you like. <b>Follow hills</b> goes back to the route</li>
+      <li>The map comes from OpenStreetMap, and loads only after you tap <b>Load map</b></li>
+      <li>Is your deck already inclined at 0 %? Tell the app once by how much, and it uses the real incline</li>
+      <li>Tap a part of the profile to see where it is on the map</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band plan" id="sync">
+  <div class="wrap">
+    <h2>All your devices, your own server</h2>
+    <p class="lede">Keep your workouts, settings and runs in sync between your phone and your computers. For that you run a small server at home, for example on a Raspberry Pi. We run no server and receive nothing. If you don't want one, the app works just as well without.</p>
+    <div class="pair">
+      <div class="shot" style="--sky:#efb27a;--floor:#c98f56"><img src="img/sync.png" alt="The app says that everything is synced" width="824" height="1784" loading="lazy"></div>
+      <div class="shot" style="--sky:#a9cbd3;--floor:#5f8f98"><img src="img/server.png" alt="The server's web page with three accounts" width="2000" height="1400" loading="lazy"></div>
+    </div>
+    <ul class="facts">
+      <li>Sign in once, and add the other devices with a QR code</li>
+      <li>One server for several people. Each account is encrypted with its own key, and the admin can't see what is in yours</li>
+      <li>An encrypted backup every night, which can be restored on a new server</li>
+      <li>A container for x86-64 and 64-bit ARM. Keep it off the internet, and use a VPN when you're out</li>
+    </ul>
+    <a class="go" href="https://github.com/FennecPace/FennecPace/blob/main/packaging/server/README.md">Set up a server</a>
+  </div>
+</section>
+
 <section class="band">
   <div class="wrap trio">
     <article id="heart">
@@ -101,7 +137,7 @@
     <article id="data">
       <svg viewBox="0 0 320 220" aria-hidden="true"><path fill="#bcd6a0" d="M0 0h320v220H0Z"/><path fill="#7ba05b" d="M0 186h320v34H0Z"/><rect x="112" y="22" width="96" height="176" rx="14" fill="#13212c"/><path fill="#f4e8d5" d="M124 42h72v128h-72Z"/><path fill="#17211d" d="M146 100h28v28h-28Z"/><path fill="none" stroke="#17211d" stroke-width="7" d="M149 100V87a11 11 0 0 1 22 0v13"/></svg>
       <h3>Your data</h3>
-      <p>No account, no ads, no tracking. Runs stay on your device until you export them or sync them with your own server. <a href="privacy/">Privacy policy</a></p>
+      <p>No account needed, no ads, no tracking. Runs stay on your device until you export them or sync them with your own server. <a href="privacy/">Privacy policy</a></p>
     </article>
   </div>
 </section>
@@ -129,6 +165,7 @@
       <tr><th scope="row">Android</th><td>APK, 64-bit ARM, Android 8 or newer</td></tr>
       <tr><th scope="row">Windows</th><td>Installer or zip</td></tr>
       <tr><th scope="row">Linux</th><td>Arch, Debian and Ubuntu, Fedora, AppImage</td></tr>
+      <tr><th scope="row">Sync server</th><td>Optional. Container for Docker or Podman, x86-64 and 64-bit ARM</td></tr>
       <tr><th scope="row">iPhone and Mac</th><td>Not planned yet</td></tr>
     </table>
     <a class="go" href="https://github.com/FennecPace/FennecPace/releases/latest">Download on GitHub</a>
